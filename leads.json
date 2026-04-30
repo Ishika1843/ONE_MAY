@@ -1,0 +1,736 @@
+[
+  {
+    "id": "LD0001",
+    "phone": "9875XXXXXX",
+    "name": "Manish Nair",
+    "age": 26,
+    "epfo_status": "Registered - Low Balance",
+    "cibil_score": 656,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Not Registered",
+    "location": "Urban",
+    "score": 44,
+    "category": "Low",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 15-20x annual income coverage",
+      "Critical Illness Rider for early protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0002",
+    "phone": "9876XXXXXX",
+    "name": "Ajay Mukherjee",
+    "age": 26,
+    "epfo_status": "Not Registered",
+    "cibil_score": 571,
+    "vahan_status": "No Vehicle",
+    "gst_status": "Not Registered",
+    "location": "Urban",
+    "score": 4,
+    "category": "Low",
+    "how_to_communicate": [
+      "Start with basic term insurance education",
+      "Address financial concerns with flexible premium options",
+      "Educate on EPFO benefits and retirement planning"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 15-20x annual income coverage",
+      "Critical Illness Rider for early protection"
+    ],
+    "success_milestone": [
+      "Nurture for 1-2 weeks before closing attempt",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0003",
+    "phone": "9870XXXXXX",
+    "name": "Deepak Mehta",
+    "age": 39,
+    "epfo_status": "Registered - Medium Balance",
+    "cibil_score": 747,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Registered - Regular",
+    "location": "Rural",
+    "score": 87,
+    "category": "High",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 10-15x annual income coverage",
+      "Health Insurance for family",
+      "ULIP for wealth creation + protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0004",
+    "phone": "9874XXXXXX",
+    "name": "Meera Saxena",
+    "age": 38,
+    "epfo_status": "Registered - Medium Balance",
+    "cibil_score": 611,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Not Registered",
+    "location": "Urban",
+    "score": 45,
+    "category": "Low",
+    "how_to_communicate": [
+      "Start with basic term insurance education",
+      "Address financial concerns with flexible premium options",
+      "Leverage EPFO registration as financial awareness indicator"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 10-15x annual income coverage",
+      "Health Insurance for family",
+      "ULIP for wealth creation + protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Nurture for 1-2 weeks before closing attempt",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0005",
+    "phone": "9867XXXXXX",
+    "name": "Sunita Das",
+    "age": 41,
+    "epfo_status": "Registered - Low Balance",
+    "cibil_score": 731,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Registered - Composition",
+    "location": "Urban",
+    "score": 69,
+    "category": "Mid",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 10-15x annual income coverage",
+      "Health Insurance for family",
+      "ULIP for wealth creation + protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0006",
+    "phone": "9867XXXXXX",
+    "name": "Amit Chopra",
+    "age": 48,
+    "epfo_status": "Near Retirement",
+    "cibil_score": 708,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Not Registered",
+    "location": "Urban",
+    "score": 64,
+    "category": "Mid",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 8-10x annual income coverage",
+      "Pension Plan for retirement security",
+      "Health Insurance with senior citizen benefits",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0007",
+    "phone": "9875XXXXXX",
+    "name": "Meera Reddy",
+    "age": 49,
+    "epfo_status": "Registered - High Balance",
+    "cibil_score": 778,
+    "vahan_status": "4-Wheeler Only",
+    "gst_status": "Registered - Regular",
+    "location": "Urban",
+    "score": 97,
+    "category": "High",
+    "how_to_communicate": [
+      "Emphasize premium payment flexibility and premium waiver benefits",
+      "Highlight claim settlement ratio and service quality",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 8-10x annual income coverage",
+      "Pension Plan for retirement security",
+      "Health Insurance with senior citizen benefits",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 2-3 calls - high conversion potential",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0008",
+    "phone": "9872XXXXXX",
+    "name": "Arun Mehta",
+    "age": 29,
+    "epfo_status": "Not Registered",
+    "cibil_score": 613,
+    "vahan_status": "No Vehicle",
+    "gst_status": "Not Registered",
+    "location": "Rural",
+    "score": 12,
+    "category": "Low",
+    "how_to_communicate": [
+      "Start with basic term insurance education",
+      "Address financial concerns with flexible premium options",
+      "Educate on EPFO benefits and retirement planning"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 15-20x annual income coverage",
+      "Critical Illness Rider for early protection"
+    ],
+    "success_milestone": [
+      "Nurture for 1-2 weeks before closing attempt",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0009",
+    "phone": "9868XXXXXX",
+    "name": "Arun Mehta",
+    "age": 39,
+    "epfo_status": "Registered - High Balance",
+    "cibil_score": 724,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Registered - Regular",
+    "location": "Urban",
+    "score": 87,
+    "category": "High",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 10-15x annual income coverage",
+      "Health Insurance for family",
+      "ULIP for wealth creation + protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0010",
+    "phone": "9875XXXXXX",
+    "name": "Ravi Iyer",
+    "age": 38,
+    "epfo_status": "Registered - High Balance",
+    "cibil_score": 791,
+    "vahan_status": "2-Wheeler + 4-Wheeler",
+    "gst_status": "Registered - Composition",
+    "location": "Rural",
+    "score": 92,
+    "category": "High",
+    "how_to_communicate": [
+      "Emphasize premium payment flexibility and premium waiver benefits",
+      "Highlight claim settlement ratio and service quality",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 10-15x annual income coverage",
+      "Health Insurance for family",
+      "ULIP for wealth creation + protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 2-3 calls - high conversion potential",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0011",
+    "phone": "9874XXXXXX",
+    "name": "Meera Chopra",
+    "age": 41,
+    "epfo_status": "Registered - Low Balance",
+    "cibil_score": 678,
+    "vahan_status": "2-Wheeler + 4-Wheeler",
+    "gst_status": "Registered - Composition",
+    "location": "Rural",
+    "score": 62,
+    "category": "Mid",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 10-15x annual income coverage",
+      "Health Insurance for family",
+      "ULIP for wealth creation + protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0012",
+    "phone": "9874XXXXXX",
+    "name": "Shweta Nair",
+    "age": 57,
+    "epfo_status": "Registered - High Balance",
+    "cibil_score": 694,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Not Registered",
+    "location": "Urban",
+    "score": 66,
+    "category": "Mid",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 8-10x annual income coverage",
+      "Pension Plan for retirement security",
+      "Health Insurance with senior citizen benefits",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0013",
+    "phone": "9867XXXXXX",
+    "name": "Shweta Gupta",
+    "age": 29,
+    "epfo_status": "Registered - Low Balance",
+    "cibil_score": 715,
+    "vahan_status": "2-Wheeler + 4-Wheeler",
+    "gst_status": "Registered - Composition",
+    "location": "Urban",
+    "score": 70,
+    "category": "Mid",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 15-20x annual income coverage",
+      "Critical Illness Rider for early protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0014",
+    "phone": "9868XXXXXX",
+    "name": "Sanjay Sharma",
+    "age": 42,
+    "epfo_status": "Registered - High Balance",
+    "cibil_score": 730,
+    "vahan_status": "2-Wheeler + 4-Wheeler",
+    "gst_status": "Registered - Composition",
+    "location": "Urban",
+    "score": 88,
+    "category": "High",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 10-15x annual income coverage",
+      "Health Insurance for family",
+      "ULIP for wealth creation + protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0015",
+    "phone": "9872XXXXXX",
+    "name": "Meera Verma",
+    "age": 57,
+    "epfo_status": "Registered - Medium Balance",
+    "cibil_score": 715,
+    "vahan_status": "2-Wheeler + 4-Wheeler",
+    "gst_status": "Not Registered",
+    "location": "Urban",
+    "score": 70,
+    "category": "Mid",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 8-10x annual income coverage",
+      "Pension Plan for retirement security",
+      "Health Insurance with senior citizen benefits",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0016",
+    "phone": "9868XXXXXX",
+    "name": "Kavita Chopra",
+    "age": 58,
+    "epfo_status": "Registered - Medium Balance",
+    "cibil_score": 693,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Not Registered",
+    "location": "Urban",
+    "score": 61,
+    "category": "Mid",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 8-10x annual income coverage",
+      "Pension Plan for retirement security",
+      "Health Insurance with senior citizen benefits",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0017",
+    "phone": "9876XXXXXX",
+    "name": "Vikram Pillai",
+    "age": 40,
+    "epfo_status": "Registered - High Balance",
+    "cibil_score": 695,
+    "vahan_status": "2-Wheeler + 4-Wheeler",
+    "gst_status": "Not Registered",
+    "location": "Urban",
+    "score": 71,
+    "category": "Mid",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 10-15x annual income coverage",
+      "Health Insurance for family",
+      "ULIP for wealth creation + protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0018",
+    "phone": "9868XXXXXX",
+    "name": "Ajay Das",
+    "age": 35,
+    "epfo_status": "Registered - Medium Balance",
+    "cibil_score": 753,
+    "vahan_status": "4-Wheeler Only",
+    "gst_status": "Registered - Regular",
+    "location": "Urban",
+    "score": 92,
+    "category": "High",
+    "how_to_communicate": [
+      "Emphasize premium payment flexibility and premium waiver benefits",
+      "Highlight claim settlement ratio and service quality",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 10-15x annual income coverage",
+      "Health Insurance for family",
+      "ULIP for wealth creation + protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 2-3 calls - high conversion potential",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0019",
+    "phone": "9870XXXXXX",
+    "name": "Amit Jain",
+    "age": 48,
+    "epfo_status": "Registered - High Balance",
+    "cibil_score": 774,
+    "vahan_status": "2-Wheeler + 4-Wheeler",
+    "gst_status": "Registered - Regular",
+    "location": "Urban",
+    "score": 97,
+    "category": "High",
+    "how_to_communicate": [
+      "Emphasize premium payment flexibility and premium waiver benefits",
+      "Highlight claim settlement ratio and service quality",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 8-10x annual income coverage",
+      "Pension Plan for retirement security",
+      "Health Insurance with senior citizen benefits",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 2-3 calls - high conversion potential",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0020",
+    "phone": "9876XXXXXX",
+    "name": "Pooja Singh",
+    "age": 60,
+    "epfo_status": "Registered - Medium Balance",
+    "cibil_score": 744,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Registered - Regular",
+    "location": "Urban",
+    "score": 86,
+    "category": "High",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 8-10x annual income coverage",
+      "Pension Plan for retirement security",
+      "Health Insurance with senior citizen benefits",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0021",
+    "phone": "9876XXXXXX",
+    "name": "Sunita Kumar",
+    "age": 46,
+    "epfo_status": "Registered - Medium Balance",
+    "cibil_score": 726,
+    "vahan_status": "2-Wheeler + 4-Wheeler",
+    "gst_status": "Registered - Composition",
+    "location": "Urban",
+    "score": 82,
+    "category": "Mid",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 8-10x annual income coverage",
+      "Pension Plan for retirement security",
+      "Health Insurance with senior citizen benefits",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0022",
+    "phone": "9867XXXXXX",
+    "name": "Shweta Nair",
+    "age": 55,
+    "epfo_status": "Registered - Medium Balance",
+    "cibil_score": 727,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Registered - Regular",
+    "location": "Urban",
+    "score": 83,
+    "category": "Mid",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 8-10x annual income coverage",
+      "Pension Plan for retirement security",
+      "Health Insurance with senior citizen benefits",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0023",
+    "phone": "9871XXXXXX",
+    "name": "Kiran Jain",
+    "age": 52,
+    "epfo_status": "Registered - High Balance",
+    "cibil_score": 742,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Registered - Regular",
+    "location": "Rural",
+    "score": 91,
+    "category": "High",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 8-10x annual income coverage",
+      "Pension Plan for retirement security",
+      "Health Insurance with senior citizen benefits",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0024",
+    "phone": "9875XXXXXX",
+    "name": "Anita Mehta",
+    "age": 40,
+    "epfo_status": "Registered - Low Balance",
+    "cibil_score": 662,
+    "vahan_status": "2-Wheeler + 4-Wheeler",
+    "gst_status": "Not Registered",
+    "location": "Rural",
+    "score": 49,
+    "category": "Low",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 10-15x annual income coverage",
+      "Health Insurance for family",
+      "ULIP for wealth creation + protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  },
+  {
+    "id": "LD0025",
+    "phone": "9869XXXXXX",
+    "name": "Amit Chopra",
+    "age": 40,
+    "epfo_status": "Registered - Low Balance",
+    "cibil_score": 728,
+    "vahan_status": "2-Wheeler Only",
+    "gst_status": "Registered - Regular",
+    "location": "Urban",
+    "score": 73,
+    "category": "Mid",
+    "how_to_communicate": [
+      "Focus on affordable term plans with adequate coverage",
+      "Explain importance of income protection for family",
+      "Leverage EPFO registration as financial awareness indicator",
+      "Discuss business continuity insurance needs"
+    ],
+    "recommended_policies": [
+      "Term Insurance - 10-15x annual income coverage",
+      "Health Insurance for family",
+      "ULIP for wealth creation + protection",
+      "Personal Accident Cover"
+    ],
+    "success_milestone": [
+      "Close within 3-4 calls with follow-up",
+      "Complete medical documentation within 5 days",
+      "Achieve premium payment commitment on first call"
+    ]
+  }
+]

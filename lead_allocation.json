@@ -1,0 +1,13 @@
+{
+  "allocated_leads": [
+    "LD0001",
+    "LD0002",
+    "LD0003"
+  ],
+  "timestamp": 1777573853.542636,
+  "category_counts": {
+    "High": 1,
+    "Mid": 0,
+    "Low": 2
+  }
+}

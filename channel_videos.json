@@ -1,0 +1,866 @@
+{
+  "Canara": {
+    "Canara": {
+      "Term Insurance": [
+        {
+          "id": 1,
+          "prompt": "A serene and professional background with a subtle animation of a document unfolding, revealing a brief overview of the ICICI Pru GIFT Pro policy. The camera pans across the animation, highlighting key points, as the narrator begins to speak.",
+          "video_url": "/static/videos/f8fb5f8026e6.mp4",
+          "topic": "Understanding the Policy Introduction",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.927082,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A colorful and engaging graphic illustrating the key features and benefits of the ICICI Pru GIFT Pro policy. The camera zooms in and out, highlighting the different benefits, as the narrator explains each feature in detail.",
+          "video_url": "/static/videos/3bf073dc5472.mp4",
+          "topic": "Key Features and Benefits of ICICI Pru GIFT Pro",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.927702,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A detailed and organized graphic illustrating the policy details, including the policy term, premium payment term, and premium amount. The camera pans across the graphic, highlighting key points, as the narrator explains how the policy works.",
+          "video_url": "/static/videos/5956c00940bd.mp4",
+          "topic": "Policy Details and How the Policy Works",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.92825,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A secure and professional background with a subtle animation of a policy document, highlighting the policy administration details and customer information sheet. The camera pans across the animation, emphasizing key points, as the narrator explains the importance of understanding policy administration and customer information.",
+          "video_url": "/static/videos/b134756d0a4b.mp4",
+          "topic": "Policy Administration and Customer Information",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.9287832,
+          "visible": true
+        }
+      ],
+      "Health Insurance": [
+        {
+          "id": 1,
+          "prompt": "A clean and modern living room with a calm background. On the wall, a large screen displays the ICICI Pru GIFT Pro logo. The camera pans to a family sitting on a couch, smiling and holding hands, symbolizing their financial security. The screen fades to a presentation slide displaying the guaranteed income and moneyback benefits of ICICI Pru GIFT Pro.",
+          "video_url": "/static/videos/1058ad92ef07.mp4",
+          "topic": "Understanding Policy Benefits and Features",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.506957,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A simple and organized office desk with a whiteboard in the background. The camera zooms in on a person writing key terms on the whiteboard: Proposer, Life Assured, Nominee, and Policy Term. The camera then cuts to a family sitting in a comfortable living room, with the key terms displayed on a screen behind them, explaining their roles in the policy.",
+          "video_url": "/static/videos/daa398f162a4.mp4",
+          "topic": "Understanding Policy Key Features and Terminologies",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.508171,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A modern and sleek background with a calendar and a pen, symbolizing planning and organization. The camera pans to a person sitting at a desk, calculating the premium payment and life insurance cover on a computer. The screen displays the premium payment of ₹100,000 per year for 12 years and the life insurance cover of ₹1,060,000.",
+          "video_url": "/static/videos/c0bf60b36e31.mp4",
+          "topic": "Understanding Policy Premium Payment and Life Insurance Cover",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.509009,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A serious and professional background with a contract or policy document displayed on the screen. The camera pans to a person reading the policy document carefully, with a magnifying glass in hand. The screen fades to a presentation slide displaying the policy terms and conditions.",
+          "video_url": "/static/videos/3bd94f2b0212.mp4",
+          "topic": "Understanding Policy Terms and Conditions",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.510825,
+          "visible": true
+        }
+      ]
+    },
+    "HSBC": {
+      "Term Insurance": [
+        {
+          "id": 1,
+          "prompt": "A calm and welcoming animation of a person opening a gift box, revealing a bouquet of flowers and a certificate with the ICICI Pru Gift Pro logo, as the background gradually changes to a personalized proposal document with key features highlighted.",
+          "video_url": "/static/videos/39723450b730.mp4",
+          "topic": "Introduction to ICICI Pru Gift Pro Policy",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.598975,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A vibrant and informative animation illustrating the different benefits of the ICICI Pru Gift Pro policy, with icons and visuals representing Guaranteed Income, MoneyBack Benefit, Life Insurance Cover, and Total Guaranteed Benefits, as the voiceover highlights each benefit.",
+          "video_url": "/static/videos/2eef4721aa07.mp4",
+          "topic": "Understanding Policy Benefits and Details",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.599458,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A detailed animation illustrating the ICICI Pru Gift Pro policy benefit illustration, with a visual representation of the proposer, life assured, and nominee, as the voiceover explains who the benefits are payable to and the different scenarios.",
+          "video_url": "/static/videos/a8bbf747db0f.mp4",
+          "topic": "Benefit Illustration and Payable Details",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.5998988,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A clear and concise animation summarizing the key policy details and important points of the ICICI Pru Gift Pro policy, with visuals highlighting the Guaranteed Income, MoneyBack Benefit, surrender values, and Death Benefit, as the voiceover emphasizes the importance of reviewing the policy document and sales brochure.",
+          "video_url": "/static/videos/f4df8198609f.mp4",
+          "topic": "Understanding Policy Details and Important Points",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.600438,
+          "visible": true
+        }
+      ]
+    }
+  },
+  "HSBC": {
+    "Canara": {
+      "Term Insurance": [
+        {
+          "id": 1,
+          "prompt": "A serene and professional background with a subtle animation of a document unfolding, revealing a brief overview of the ICICI Pru GIFT Pro policy. The camera pans across the animation, highlighting key points, as the narrator begins to speak.",
+          "video_url": "/static/videos/f8fb5f8026e6.mp4",
+          "topic": "Understanding the Policy Introduction",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.927082,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A colorful and engaging graphic illustrating the key features and benefits of the ICICI Pru GIFT Pro policy. The camera zooms in and out, highlighting the different benefits, as the narrator explains each feature in detail.",
+          "video_url": "/static/videos/3bf073dc5472.mp4",
+          "topic": "Key Features and Benefits of ICICI Pru GIFT Pro",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.927702,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A detailed and organized graphic illustrating the policy details, including the policy term, premium payment term, and premium amount. The camera pans across the graphic, highlighting key points, as the narrator explains how the policy works.",
+          "video_url": "/static/videos/5956c00940bd.mp4",
+          "topic": "Policy Details and How the Policy Works",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.92825,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A secure and professional background with a subtle animation of a policy document, highlighting the policy administration details and customer information sheet. The camera pans across the animation, emphasizing key points, as the narrator explains the importance of understanding policy administration and customer information.",
+          "video_url": "/static/videos/b134756d0a4b.mp4",
+          "topic": "Policy Administration and Customer Information",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.9287832,
+          "visible": true
+        }
+      ],
+      "Health Insurance": [
+        {
+          "id": 1,
+          "prompt": "A clean and modern living room with a calm background. On the wall, a large screen displays the ICICI Pru GIFT Pro logo. The camera pans to a family sitting on a couch, smiling and holding hands, symbolizing their financial security. The screen fades to a presentation slide displaying the guaranteed income and moneyback benefits of ICICI Pru GIFT Pro.",
+          "video_url": "/static/videos/1058ad92ef07.mp4",
+          "topic": "Understanding Policy Benefits and Features",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.506957,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A simple and organized office desk with a whiteboard in the background. The camera zooms in on a person writing key terms on the whiteboard: Proposer, Life Assured, Nominee, and Policy Term. The camera then cuts to a family sitting in a comfortable living room, with the key terms displayed on a screen behind them, explaining their roles in the policy.",
+          "video_url": "/static/videos/daa398f162a4.mp4",
+          "topic": "Understanding Policy Key Features and Terminologies",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.508171,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A modern and sleek background with a calendar and a pen, symbolizing planning and organization. The camera pans to a person sitting at a desk, calculating the premium payment and life insurance cover on a computer. The screen displays the premium payment of ₹100,000 per year for 12 years and the life insurance cover of ₹1,060,000.",
+          "video_url": "/static/videos/c0bf60b36e31.mp4",
+          "topic": "Understanding Policy Premium Payment and Life Insurance Cover",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.509009,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A serious and professional background with a contract or policy document displayed on the screen. The camera pans to a person reading the policy document carefully, with a magnifying glass in hand. The screen fades to a presentation slide displaying the policy terms and conditions.",
+          "video_url": "/static/videos/3bd94f2b0212.mp4",
+          "topic": "Understanding Policy Terms and Conditions",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.510825,
+          "visible": true
+        }
+      ]
+    },
+    "HSBC": {
+      "Term Insurance": [
+        {
+          "id": 1,
+          "prompt": "A calm and welcoming animation of a person opening a gift box, revealing a bouquet of flowers and a certificate with the ICICI Pru Gift Pro logo, as the background gradually changes to a personalized proposal document with key features highlighted.",
+          "video_url": "/static/videos/39723450b730.mp4",
+          "topic": "Introduction to ICICI Pru Gift Pro Policy",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.598975,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A vibrant and informative animation illustrating the different benefits of the ICICI Pru Gift Pro policy, with icons and visuals representing Guaranteed Income, MoneyBack Benefit, Life Insurance Cover, and Total Guaranteed Benefits, as the voiceover highlights each benefit.",
+          "video_url": "/static/videos/2eef4721aa07.mp4",
+          "topic": "Understanding Policy Benefits and Details",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.599458,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A detailed animation illustrating the ICICI Pru Gift Pro policy benefit illustration, with a visual representation of the proposer, life assured, and nominee, as the voiceover explains who the benefits are payable to and the different scenarios.",
+          "video_url": "/static/videos/a8bbf747db0f.mp4",
+          "topic": "Benefit Illustration and Payable Details",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.5998988,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A clear and concise animation summarizing the key policy details and important points of the ICICI Pru Gift Pro policy, with visuals highlighting the Guaranteed Income, MoneyBack Benefit, surrender values, and Death Benefit, as the voiceover emphasizes the importance of reviewing the policy document and sales brochure.",
+          "video_url": "/static/videos/f4df8198609f.mp4",
+          "topic": "Understanding Policy Details and Important Points",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.600438,
+          "visible": true
+        }
+      ]
+    }
+  },
+  "Agency": {
+    "Canara": {
+      "Term Insurance": [
+        {
+          "id": 1,
+          "prompt": "A serene and professional background with a subtle animation of a document unfolding, revealing a brief overview of the ICICI Pru GIFT Pro policy. The camera pans across the animation, highlighting key points, as the narrator begins to speak.",
+          "video_url": "/static/videos/f8fb5f8026e6.mp4",
+          "topic": "Understanding the Policy Introduction",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.927082,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A colorful and engaging graphic illustrating the key features and benefits of the ICICI Pru GIFT Pro policy. The camera zooms in and out, highlighting the different benefits, as the narrator explains each feature in detail.",
+          "video_url": "/static/videos/3bf073dc5472.mp4",
+          "topic": "Key Features and Benefits of ICICI Pru GIFT Pro",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.927702,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A detailed and organized graphic illustrating the policy details, including the policy term, premium payment term, and premium amount. The camera pans across the graphic, highlighting key points, as the narrator explains how the policy works.",
+          "video_url": "/static/videos/5956c00940bd.mp4",
+          "topic": "Policy Details and How the Policy Works",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.92825,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A secure and professional background with a subtle animation of a policy document, highlighting the policy administration details and customer information sheet. The camera pans across the animation, emphasizing key points, as the narrator explains the importance of understanding policy administration and customer information.",
+          "video_url": "/static/videos/b134756d0a4b.mp4",
+          "topic": "Policy Administration and Customer Information",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.9287832,
+          "visible": true
+        }
+      ],
+      "Health Insurance": [
+        {
+          "id": 1,
+          "prompt": "A clean and modern living room with a calm background. On the wall, a large screen displays the ICICI Pru GIFT Pro logo. The camera pans to a family sitting on a couch, smiling and holding hands, symbolizing their financial security. The screen fades to a presentation slide displaying the guaranteed income and moneyback benefits of ICICI Pru GIFT Pro.",
+          "video_url": "/static/videos/1058ad92ef07.mp4",
+          "topic": "Understanding Policy Benefits and Features",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.506957,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A simple and organized office desk with a whiteboard in the background. The camera zooms in on a person writing key terms on the whiteboard: Proposer, Life Assured, Nominee, and Policy Term. The camera then cuts to a family sitting in a comfortable living room, with the key terms displayed on a screen behind them, explaining their roles in the policy.",
+          "video_url": "/static/videos/daa398f162a4.mp4",
+          "topic": "Understanding Policy Key Features and Terminologies",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.508171,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A modern and sleek background with a calendar and a pen, symbolizing planning and organization. The camera pans to a person sitting at a desk, calculating the premium payment and life insurance cover on a computer. The screen displays the premium payment of ₹100,000 per year for 12 years and the life insurance cover of ₹1,060,000.",
+          "video_url": "/static/videos/c0bf60b36e31.mp4",
+          "topic": "Understanding Policy Premium Payment and Life Insurance Cover",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.509009,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A serious and professional background with a contract or policy document displayed on the screen. The camera pans to a person reading the policy document carefully, with a magnifying glass in hand. The screen fades to a presentation slide displaying the policy terms and conditions.",
+          "video_url": "/static/videos/3bd94f2b0212.mp4",
+          "topic": "Understanding Policy Terms and Conditions",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.510825,
+          "visible": true
+        }
+      ]
+    },
+    "HSBC": {
+      "Term Insurance": [
+        {
+          "id": 1,
+          "prompt": "A calm and welcoming animation of a person opening a gift box, revealing a bouquet of flowers and a certificate with the ICICI Pru Gift Pro logo, as the background gradually changes to a personalized proposal document with key features highlighted.",
+          "video_url": "/static/videos/39723450b730.mp4",
+          "topic": "Introduction to ICICI Pru Gift Pro Policy",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.598975,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A vibrant and informative animation illustrating the different benefits of the ICICI Pru Gift Pro policy, with icons and visuals representing Guaranteed Income, MoneyBack Benefit, Life Insurance Cover, and Total Guaranteed Benefits, as the voiceover highlights each benefit.",
+          "video_url": "/static/videos/2eef4721aa07.mp4",
+          "topic": "Understanding Policy Benefits and Details",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.599458,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A detailed animation illustrating the ICICI Pru Gift Pro policy benefit illustration, with a visual representation of the proposer, life assured, and nominee, as the voiceover explains who the benefits are payable to and the different scenarios.",
+          "video_url": "/static/videos/a8bbf747db0f.mp4",
+          "topic": "Benefit Illustration and Payable Details",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.5998988,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A clear and concise animation summarizing the key policy details and important points of the ICICI Pru Gift Pro policy, with visuals highlighting the Guaranteed Income, MoneyBack Benefit, surrender values, and Death Benefit, as the voiceover emphasizes the importance of reviewing the policy document and sales brochure.",
+          "video_url": "/static/videos/f4df8198609f.mp4",
+          "topic": "Understanding Policy Details and Important Points",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.600438,
+          "visible": true
+        }
+      ]
+    }
+  },
+  "DD": {
+    "Canara": {
+      "Term Insurance": [
+        {
+          "id": 1,
+          "prompt": "A serene and professional background with a subtle animation of a document unfolding, revealing a brief overview of the ICICI Pru GIFT Pro policy. The camera pans across the animation, highlighting key points, as the narrator begins to speak.",
+          "video_url": "/static/videos/f8fb5f8026e6.mp4",
+          "topic": "Understanding the Policy Introduction",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.927082,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A colorful and engaging graphic illustrating the key features and benefits of the ICICI Pru GIFT Pro policy. The camera zooms in and out, highlighting the different benefits, as the narrator explains each feature in detail.",
+          "video_url": "/static/videos/3bf073dc5472.mp4",
+          "topic": "Key Features and Benefits of ICICI Pru GIFT Pro",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.927702,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A detailed and organized graphic illustrating the policy details, including the policy term, premium payment term, and premium amount. The camera pans across the graphic, highlighting key points, as the narrator explains how the policy works.",
+          "video_url": "/static/videos/5956c00940bd.mp4",
+          "topic": "Policy Details and How the Policy Works",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.92825,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A secure and professional background with a subtle animation of a policy document, highlighting the policy administration details and customer information sheet. The camera pans across the animation, emphasizing key points, as the narrator explains the importance of understanding policy administration and customer information.",
+          "video_url": "/static/videos/b134756d0a4b.mp4",
+          "topic": "Policy Administration and Customer Information",
+          "category": "Term Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777573239.9287832,
+          "visible": true
+        }
+      ],
+      "Health Insurance": [
+        {
+          "id": 1,
+          "prompt": "A clean and modern living room with a calm background. On the wall, a large screen displays the ICICI Pru GIFT Pro logo. The camera pans to a family sitting on a couch, smiling and holding hands, symbolizing their financial security. The screen fades to a presentation slide displaying the guaranteed income and moneyback benefits of ICICI Pru GIFT Pro.",
+          "video_url": "/static/videos/1058ad92ef07.mp4",
+          "topic": "Understanding Policy Benefits and Features",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.506957,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A simple and organized office desk with a whiteboard in the background. The camera zooms in on a person writing key terms on the whiteboard: Proposer, Life Assured, Nominee, and Policy Term. The camera then cuts to a family sitting in a comfortable living room, with the key terms displayed on a screen behind them, explaining their roles in the policy.",
+          "video_url": "/static/videos/daa398f162a4.mp4",
+          "topic": "Understanding Policy Key Features and Terminologies",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.508171,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A modern and sleek background with a calendar and a pen, symbolizing planning and organization. The camera pans to a person sitting at a desk, calculating the premium payment and life insurance cover on a computer. The screen displays the premium payment of ₹100,000 per year for 12 years and the life insurance cover of ₹1,060,000.",
+          "video_url": "/static/videos/c0bf60b36e31.mp4",
+          "topic": "Understanding Policy Premium Payment and Life Insurance Cover",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.509009,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A serious and professional background with a contract or policy document displayed on the screen. The camera pans to a person reading the policy document carefully, with a magnifying glass in hand. The screen fades to a presentation slide displaying the policy terms and conditions.",
+          "video_url": "/static/videos/3bd94f2b0212.mp4",
+          "topic": "Understanding Policy Terms and Conditions",
+          "category": "Health Insurance",
+          "department": "Canara",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777567085.510825,
+          "visible": true
+        }
+      ]
+    },
+    "HSBC": {
+      "Term Insurance": [
+        {
+          "id": 1,
+          "prompt": "A calm and welcoming animation of a person opening a gift box, revealing a bouquet of flowers and a certificate with the ICICI Pru Gift Pro logo, as the background gradually changes to a personalized proposal document with key features highlighted.",
+          "video_url": "/static/videos/39723450b730.mp4",
+          "topic": "Introduction to ICICI Pru Gift Pro Policy",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.598975,
+          "visible": true
+        },
+        {
+          "id": 2,
+          "prompt": "A vibrant and informative animation illustrating the different benefits of the ICICI Pru Gift Pro policy, with icons and visuals representing Guaranteed Income, MoneyBack Benefit, Life Insurance Cover, and Total Guaranteed Benefits, as the voiceover highlights each benefit.",
+          "video_url": "/static/videos/2eef4721aa07.mp4",
+          "topic": "Understanding Policy Benefits and Details",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.599458,
+          "visible": true
+        },
+        {
+          "id": 3,
+          "prompt": "A detailed animation illustrating the ICICI Pru Gift Pro policy benefit illustration, with a visual representation of the proposer, life assured, and nominee, as the voiceover explains who the benefits are payable to and the different scenarios.",
+          "video_url": "/static/videos/a8bbf747db0f.mp4",
+          "topic": "Benefit Illustration and Payable Details",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.5998988,
+          "visible": true
+        },
+        {
+          "id": 4,
+          "prompt": "A clear and concise animation summarizing the key policy details and important points of the ICICI Pru Gift Pro policy, with visuals highlighting the Guaranteed Income, MoneyBack Benefit, surrender values, and Death Benefit, as the voiceover emphasizes the importance of reviewing the policy document and sales brochure.",
+          "video_url": "/static/videos/f4df8198609f.mp4",
+          "topic": "Understanding Policy Details and Important Points",
+          "category": "Term Insurance",
+          "department": "HSBC",
+          "source_pdf": "IPru GIFT Pro_45-12-5-20 (1).pdf",
+          "channels": [
+            "Canara",
+            "HSBC",
+            "Agency",
+            "DD"
+          ],
+          "assigned_at": 1777570895.600438,
+          "visible": true
+        }
+      ]
+    }
+  }
+}
